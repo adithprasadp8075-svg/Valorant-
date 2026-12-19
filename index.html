@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEON DISTRICT // Tactical FPS</title>
+</head>
+<body>
+  <div id="game">
+    <div id="topbar"><span>ND // TRAINING SIM</span><span id="status">SYSTEM READY</span></div>
+    <div id="crosshair"><i></i><b></b></div>
+    <div id="hud">
+      <div class="hud-card"><small>VITALS</small><strong id="health">100</strong></div>
+      <div class="hud-card"><small>MAG</small><strong id="ammo">12 / ∞</strong></div>
+      <div class="hud-card"><small>TARGETS</small><strong id="hits">0</strong></div>
+    </div>
+    <div id="toast">CLICK TO ENTER TRAINING SIM</div>
+    <div id="help">
+      <b>CONTROLS</b><br>
+      WASD move · Mouse look · Click fire<br>
+      Space jump · Ctrl crouch · Shift sprint<br>
+      R reload · Esc release cursor
+    </div>
+    <div id="hitmarker">×</div>
+    <div id="mobile-controls">
+      <div id="joystick"><div id="stick"></div></div>
+      <div id="mobile-actions">
+        <button id="fire-btn" aria-label="Fire">FIRE</button>
+        <button id="jump-btn" aria-label="Jump">JUMP</button>
+        <button id="crouch-btn" aria-label="Crouch">CROUCH</button>
+        <button id="reload-btn" aria-label="Reload">RELOAD</button>
+        <button id="sprint-btn" aria-label="Sprint">RUN</button>
+      </div>
+      <div id="look-hint">DRAG RIGHT SIDE TO LOOK</div>
+    </div>
+    <div id="overlay">
+      <div class="panel">
+        <div class="eyebrow">TACTICAL SIMULATION // PHASE 01</div>
+        <h1>NEON<br><em>DISTRICT</em></h1>
+        <p>Enter the training zone. Test movement, collision and target practice.</p>
+        <button id="start">DEPLOY</button>
+        <small>Original browser-based tactical FPS prototype</small>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
